@@ -103,6 +103,56 @@ You can also output any field via the shortcode:
 - WordPress 5.9 or higher
 - PHP 8.1 or higher
 
+== Frequently Asked Questions ==
+
+= Do I need Elementor or WPForms to use this plugin? =
+
+No. Both integrations load only when the respective plugin is active. Elementor Dynamic Tags require Elementor Pro; basic placeholders and shortcodes work with any theme.
+
+= Where can I use the placeholders? =
+
+Anywhere the content passes through WordPress filters — posts, pages, classic and block widgets, Elementor text widgets, and Elementor templates (headers, footers, archives). Type the placeholder directly into the content, for example `(PHONE)` or `(EMAIL)`.
+
+= How do I create a click-to-call or email link? =
+
+Use the link placeholders inside an anchor:
+
+`<a href="(PHONE_LINK)">Call us</a>`
+`<a href="(EMAIL_LINK)">Email us</a>`
+`<a href="(ADDRESS_LINK)" target="_blank" rel="noopener">Get directions</a>`
+
+`(PHONE_LINK)` outputs a `tel:` URI, `(EMAIL_LINK)` a spam-obfuscated `mailto:` URI, and `(ADDRESS_LINK)` a Google Maps search URL unless a custom Maps URL is set.
+
+= Why is my phone number reported as invalid? =
+
+Phone validation depends on the Default Country setting. Choose the correct country first, then enter the number in national or international format. The admin shows the formatted national number when the value is valid.
+
+= Can I use the fields without typing placeholders in Elementor? =
+
+Yes, with Elementor Pro. Click the dynamic tag icon on any supported control, open the "Dynamic Contact Info" group, choose "DCIB Contact Info", then pick a field. Changes appear in the Elementor preview without reloading the page.
+
+= How do I add my own fields? =
+
+Click "Add Custom Field", enter a key and value, and choose a type (Phone, Email, Address, or Text). Keys are normalized to the `(KEY)` format. Phone, email, and address custom fields also get a `(KEY_LINK)` variant automatically.
+
+= What happens to my data if I delete the plugin? =
+
+The plugin stores values in the `dcib_*` options. Deleting the plugin through the Plugins screen removes them along with the plugin files. Deactivate only if you want to keep the data.
+
+= Does it work with caching plugins? =
+
+Yes. Placeholders are replaced server-side when the page renders, so a cached page keeps the values from the moment it was cached. Clear the page cache after updating your contact details.
+
+= Where do I report a bug or request a feature? =
+
+Open an issue at https://github.com/webdevsuperfast/ra-dynamic-contact-info-blocks/issues.
+
+== Screenshots ==
+
+1. Settings screen with default country, phone, email, address, optional Maps URL, and custom fields.
+2. Elementor Icon List using the DCIB Contact Info dynamic tag for the item text and link.
+3. WPForms Smart Tags dropdown listing the DCIB Phone, Email, and Address tags.
+
 == Changelog ==
 
 = 1.0.3 =
