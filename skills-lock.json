@@ -78,6 +78,13 @@
       "computedHash": "b431fb4ed63e9054ef52bc9eb1a76af77f493b354516489bba7ebe673234e60a",
       "commit": "91e410d0f6ae0ab31cb5f12102b3e1f16d6cda99"
     },
+    "local-ci": {
+      "source": "redwoodjs/local-ci",
+      "commit": "c8597bb695a4cab84002f5977dd22ec56156cbab",
+      "sourceType": "github",
+      "skillPath": "skills/local-ci/SKILL.md",
+      "computedHash": "5bde9cd604db9bff3eaa69b86a4edd18af23214f5ef153db40c1c91de71997d1"
+    },
     "security-testing": {
       "source": "petrkindlmann/qa-skills",
       "sourceType": "github",
