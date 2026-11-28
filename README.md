@@ -92,6 +92,14 @@ These tags will be replaced with the current DCIB field values when the email is
 
 ## Changelog
 
+### 1.0.4
+
+- Official WordPress plugin repository listing
+
+### 1.0.3
+
+- Validate and normalize serialized phone `tel` values during settings sanitization.
+
 ### 1.0.2
 
 - Fix false phone validation error on first save
