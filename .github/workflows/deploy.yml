@@ -58,6 +58,7 @@ jobs:
           HEADER_VERSION=$(grep -oP "^\s*\*\s*Version:\s*\K[0-9]+\.[0-9]+(\.[0-9]+)?" ra-dynamic-contact-info-blocks.php || true)
           STABLE_TAG=$(grep -oP "^\s*Stable tag:\s*\K[0-9]+\.[0-9]+(\.[0-9]+)?" readme.txt || true)
           TAG_VERSION="${GITHUB_REF#refs/tags/}"
+          TAG_VERSION="${TAG_VERSION#v}"
 
           if [ -z "${PLUGIN_VERSION}" ]; then
             echo "::error::Could not read DCIB_VERSION from ra-dynamic-contact-info-blocks.php"
@@ -65,7 +66,7 @@ jobs:
           fi
 
           if [ "${TAG_VERSION}" != "${PLUGIN_VERSION}" ]; then
-            echo "::error::Version mismatch! Tag: ${TAG_VERSION}, Plugin: ${PLUGIN_VERSION} (use an unprefixed version tag)"
+            echo "::error::Version mismatch! Tag: ${GITHUB_REF#refs/tags/}, Plugin: ${PLUGIN_VERSION} (tag must be X.Y.Z or vX.Y.Z)"
             exit 1
           fi
 
