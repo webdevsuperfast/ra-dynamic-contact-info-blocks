@@ -1,0 +1,17 @@
+/.wordpress-org
+/.git
+/.github
+/.gitignore
+/.editorconfig
+/phpcs.xml
+/composer.json
+/composer.lock
+/composer.phar
+*.md
+*.json
+/.agents
+/vendor
+/node_modules
+/dist
+/build.js
+/.distignore
