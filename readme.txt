@@ -23,15 +23,15 @@ Dynamic Contact Info Blocks is a WordPress plugin that helps you effortlessly ma
 - Clipboard copy functionality for easy placeholder copying
 - Responsive admin interface
 - Clean and organized code structure following WordPress Plugin Boilerplate standards
-- Elementor integration: Works seamlessly with Elementor headers, footers, and widgets
-- Elementor Dynamic Tags: Select DCIB fields directly in Elementor controls (requires Elementor Pro)
-- WPForms Smart Tags: Use DCIB fields in WPForms notifications and confirmations (requires WPForms)
-- Dynamic preview: Changes are reflected in real-time in Elementor frontend editor
-- Phone validation: Validates and formats phone numbers with country-specific rules (uses libphonenumber)
-- Global country selector: Set default country for phone number formatting and validation
-- Link placeholders: Auto-generated tel:, mailto:, and map link variants for every field
-- Maps URL override: Custom Google Maps or Apple Maps URL replaces auto-generated address link
-- Email anti-spam: mailto: links encoded to deter harvesters
+- **Elementor integration:** Works seamlessly with Elementor headers, footers, and widgets
+- **Elementor Dynamic Tags:** Select DCIB fields directly in Elementor controls (requires Elementor Pro)
+- **WPForms Smart Tags:** Use DCIB fields in WPForms notifications and confirmations (requires WPForms)
+- **Dynamic preview:** Changes are reflected in real-time in Elementor frontend editor
+- **Phone validation:** Validates and formats phone numbers with country-specific rules (uses libphonenumber)
+- **Global country selector:** Set default country for phone number formatting and validation
+- **Link placeholders:** Auto-generated `tel:`, `mailto:`, and map link variants for every field
+- **Maps URL override:** Custom Google Maps or Apple Maps URL replaces auto-generated address link
+- **Email anti-spam:** `mailto:` links encoded to deter harvesters
 
 ### Elementor Integration
 
@@ -59,8 +59,8 @@ If you have WPForms installed, you can use DCIB fields in form notifications and
 
 1. In WPForms form builder, go to Settings > Notifications
 2. In the email message, click "Show Smart Tags"
-3. Look for DCIB tags like {dcib_phone}, {dcib_email}, {dcib_address}
-4. Custom fields will appear as {dcib_your_custom_key}
+3. Look for DCIB tags like `{dcib_phone}`, `{dcib_email}`, `{dcib_address}`
+4. Custom fields will appear as `{dcib_your_custom_key}`
 
 These tags will be replaced with the current DCIB field values when the email is sent.
 
@@ -81,7 +81,7 @@ Use these placeholders in your posts, pages, or widgets:
 
 Create custom fields with unique identifiers in the format `(CUSTOMFIELD)`. The value will be replaced wherever the identifier is used.
 
-Phone, email, and address custom fields automatically get link variants — (CUSTOMFIELD_LINK) for tel:, mailto:, or map URLs.
+Phone, email, and address custom fields automatically get link variants — `(CUSTOMFIELD_LINK)` for `tel:`, `mailto:`, or map URLs.
 
 #### Shortcode
 
@@ -145,7 +145,7 @@ Yes. Placeholders are replaced server-side when the page renders, so a cached pa
 
 = Where do I report a bug or request a feature? =
 
-Open an issue at https://github.com/webdevsuperfast/ra-dynamic-contact-info-blocks/issues.
+Open an issue at [GitHub](https://github.com/webdevsuperfast/ra-dynamic-contact-info-blocks/issues).
 
 == Screenshots ==
 
