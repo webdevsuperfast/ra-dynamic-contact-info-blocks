@@ -123,13 +123,15 @@ class DCIB_Admin {
 	 * @return void
 	 */
 	public function add_plugin_admin_menu() {
+		$menu_icon = function_exists( 'wp_is_valid_icon_name' ) ? 'core-admin/mobile' : 'dashicons-phone';
+
 		add_menu_page(
 			__( 'Dynamic Contact Info Blocks', 'ra-dynamic-contact-info-blocks' ),
 			__( 'Contact Info', 'ra-dynamic-contact-info-blocks' ),
 			'manage_options',
 			'dcib-settings',
 			array( $this, 'display_plugin_admin_page' ),
-			'dashicons-phone',
+			$menu_icon,
 			60
 		);
 
