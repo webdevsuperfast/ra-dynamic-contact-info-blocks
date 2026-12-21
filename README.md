@@ -92,6 +92,13 @@ These tags will be replaced with the current DCIB field values when the email is
 
 ## Changelog
 
+### 1.0.5
+
+- Updated admin menu icon to use the WordPress 7.2 SVG icon API with a Dashicons fallback.
+- Updated libphonenumber-js to 1.13.19.
+- Updated tested up to WordPress 7.2.
+- Improved readme formatting and readability.
+
 ### 1.0.4
 
 - Official WordPress plugin repository listing

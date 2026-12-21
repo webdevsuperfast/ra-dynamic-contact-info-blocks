@@ -4,7 +4,7 @@ Contributors: frodobean
 Tags: contact, shortcode, phone, email, address
 Requires at least: 5.9
 Tested up to: 7.2
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 Requires PHP: 8.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -154,6 +154,13 @@ Open an issue at [GitHub](https://github.com/webdevsuperfast/ra-dynamic-contact-
 3. WPForms Smart Tags dropdown listing the DCIB Phone, Email, and Address tags.
 
 == Changelog ==
+
+= 1.0.5 =
+
+* Updated admin menu icon to use the WordPress 7.2 SVG icon API with a Dashicons fallback.
+* Updated libphonenumber-js to 1.13.19.
+* Updated tested up to WordPress 7.2.
+* Improved readme formatting and readability.
 
 = 1.0.4 =
 
